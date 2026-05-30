@@ -1,0 +1,6 @@
+{
+  "name": "Raha - Mind Emptying Space",
+  "description": "یک کهکشان امن و خلاقانه برای رها کردن افکار، تبدیل آن‌ها به کیمیا یا ستاره‌های درخشان و یافتن آرامش درونی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
